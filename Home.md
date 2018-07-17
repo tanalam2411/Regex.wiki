@@ -7,7 +7,7 @@
     <th class="tg-yw4l"><b>Example</b></th>
   </tr>
   <tr>
-    <td class="tg-yw4l">(\d{4})</td>
+    <td class="tg-yw4l">(\d{n})</td>
     <td class="tg-yw4l">
         <pre> \d => Match the decimals 0-9
         </pre></td>
