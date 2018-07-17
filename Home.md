@@ -10,6 +10,8 @@
     <td class="tg-yw4l">(\d{n})</td>
     <td class="tg-yw4l">
         <pre> \d => Match the decimals 0-9
+ {} => how many letters you will allow
+ () => create a numbered capturing group
         </pre></td>
     <td class="tg-yw4l">
 <pre>
@@ -22,6 +24,8 @@ print re.findall(r"(\d{4})", s)
 # ['1562', '9960', '1564', '5023']
 print re.findall(r"(\d{4})\s*(\d{4})", s)
 # [('1562', '9960'), ('1564', '5023')]
+print re.findall(r"\d{4}\s*\d{4}", s)
+# ['1562  9960', '1564  5023']
 </pre>
 </td>
   </tr>
